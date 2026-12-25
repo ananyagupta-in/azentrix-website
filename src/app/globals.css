@@ -1,26 +1,48 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --az-navy: #142d4e;
+  --az-blue: #245b96;
+  --az-slate: #7189a5;
+  --az-offwhite: #f5f7fa;
+  --az-white: #ffffff;
+  --az-ink: #263445;
+  --az-border: #dce3ec;
+  --az-border-subtle: #e8edf3;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-navy: var(--az-navy);
+  --color-institutional: var(--az-blue);
+  --color-slate-blue: var(--az-slate);
+  --color-offwhite: var(--az-offwhite);
+  --color-surface: var(--az-white);
+  --color-ink: var(--az-ink);
+  --color-border: var(--az-border);
+  --color-border-subtle: var(--az-border-subtle);
+  --font-sans: var(--font-ibm-plex-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--az-white);
+  color: var(--az-ink);
+  font-family: var(--font-ibm-plex-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #245b96;
+  color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
